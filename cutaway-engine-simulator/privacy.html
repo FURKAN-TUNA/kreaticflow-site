@@ -24,37 +24,44 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Cutaway: Engine Simulator · KreaticFlow · Last updated 11 November 2026</p>
+  <p class="meta">Cutaway: Engine Simulator · KreaticFlow · Last updated 27 November 2026</p>
 
   <p>Cutaway: Engine Simulator is an Android app that shows cutaway views of four engine layouts (I4, V6, V8, V12)
-  with a throttle control and synthesized engine sound. The simulation and the sound run on your device.
+  with throttle, clutch and gear controls, three play modes and engine sound generated on your device. The simulation and the sound run on your device.
   There is no account, no sign-up and no server operated by KreaticFlow.</p>
 
   <h2>Data stored on your device</h2>
-  <p>The current version saves no user settings or progress. When it runs in an automated test loop (Firebase Test Lab
+  <p>The app saves your progress (levels, stars, streak, purchase state) and your settings (language, units) in files in its own storage on your
+  device; the app does not send these files to a server operated by KreaticFlow. When it runs in an automated test loop (Firebase Test Lab
   Game Loop), it writes performance measurement files (frame times, audio timing) to the app's own storage on that
   device; the app does not send these files anywhere. Uninstalling the app deletes all of its local files.</p>
 
-  <h2>Ads</h2>
-  <p>The current test version does not contain an advertising SDK and does not show ads. Later versions are planned to
-  show ads via Google AdMob. When they do, Google may process the advertising ID and device identifiers for ad delivery
-  and frequency capping. Users in the EEA, the UK and Switzerland will be asked for consent through Google's User
-  Messaging Platform. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
-  <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.
-  This page will be updated before such a version is released.</p>
+  <h2>Ads and purchases</h2>
+  <p>The app shows ads through Google AdMob (rewarded and interstitial ads; no banners). Google's Mobile Ads SDK collects and processes,
+  for ad delivery, analytics and fraud prevention: your IP address (which can indicate approximate location), app interactions
+  (such as app launches, taps and video views), diagnostic data (such as launch time, hang rate and energy usage) and device
+  identifiers, including the Android advertising ID. The advertising ID is only used if you allow it, and you can reset or delete it in your
+  device settings. The app declares the <code>AD_ID</code> permission for this purpose.</p>
+  <p>Where required (for example in the EEA, the UK and Switzerland), the app asks for your consent through Google's User Messaging Platform
+  (UMP) before requesting ads. You can reopen these privacy options at any time in the app's Settings screen when the option is shown. After you buy
+  "Remove ads", the app no longer shows ads.</p>
+  <p>The app offers one in-app purchase, "Remove ads", through Google Play Billing using Unity IAP. Payment is handled by Google Play; we do not
+  receive your payment card details. Unity IAP may process purchase history, device identifiers, approximate location and crash and
+  performance diagnostics, as described in Unity's documentation (<a href="https://docs.unity.com/en-us/iap/privacy-and-consent/google-play-data-safety">Unity IAP: Google Play data safety</a>).
+  The app does not use Unity Gaming Services sign-in.</p>
+  <p>See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
+  <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
 
   <h2>Engine and analytics</h2>
   <p>The app is built with the Unity engine. Unity may send anonymous device hardware statistics (for example device
   model, operating system version and graphics hardware) to Unity Technologies; see the
-  <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>. If usage analytics (for example Firebase
-  Analytics by Google) are added in a later version, they will be described here before that version is released.</p>
+  <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>. This version does not include Firebase or any other usage analytics service of our own. If usage analytics are added in a later version, they will be described here before that version is released.</p>
 
   <h2>Sharing and sale</h2>
-  <p>We do not sell data. Apart from the services named above, no data is shared with third parties.</p>
+  <p>We do not sell data. Apart from the services named above (Google AdMob, Google Play, Unity), the app shares no data with third parties.</p>
 
   <h2>Deletion and requests</h2>
-  <p>Uninstalling the app deletes all locally stored data. You can reset your advertising ID in your device settings.
-  For deletion or other requests, contact us by email.</p>
+  <p>Uninstalling the app deletes all locally stored data. There is no account and we hold no server-side copy of your progress, so there is nothing for us to delete on our side. You can reset your advertising ID in your device settings. For other requests, contact us by email.</p>
 
   <h2>Children</h2>
   <p>The app is intended for a general audience aged 13 and over and is not directed at children.</p>
